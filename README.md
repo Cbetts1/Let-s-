@@ -64,7 +64,7 @@
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/Cbetts1/Let-s-.git
-cd Let-s-
+cd Let-s-.git
 ```
 
 ### 2. Install Backend Dependencies

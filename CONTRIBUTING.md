@@ -25,7 +25,7 @@ Feature requests are welcome! Please:
 1. **Fork the repository**
    ```bash
    git clone https://github.com/Cbetts1/Let-s-.git
-   cd Let-s-
+   cd Let-s-.git
    ```
 
 2. **Create a feature branch**

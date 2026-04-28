@@ -69,7 +69,7 @@ if [ -d "$INSTALL_DIR/.git" ]; then
     cd $INSTALL_DIR
     sudo git pull
 else
-    sudo git clone https://github.com/Cbetts1/Let-s- $INSTALL_DIR
+    sudo git clone https://github.com/Cbetts1/Let-s-.git $INSTALL_DIR
 fi
 
 # Set ownership

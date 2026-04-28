@@ -4,8 +4,8 @@ After=network.target
 
 [Service]
 Type=simple
-User=www-data
-Group=www-data
+User=vpsbuilder
+Group=vpsbuilder
 WorkingDirectory=/opt/vpsbuilder/backend
 Environment="PATH=/opt/vpsbuilder/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 Environment="PYTHONUNBUFFERED=1"
