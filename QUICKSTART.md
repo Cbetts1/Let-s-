@@ -16,7 +16,7 @@ Run the automated installer:
 
 ```bash
 # Download and run the installer
-curl -fsSL https://raw.githubusercontent.com/Cbetts1/Let-s-.git/main/deployment/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Cbetts1/Let-s-/main/deployment/install.sh | bash
 ```
 
 Or clone and run manually:
@@ -24,7 +24,7 @@ Or clone and run manually:
 ```bash
 # Clone the repository
 git clone https://github.com/Cbetts1/Let-s-.git
-cd Let-s-.git
+cd Let-s-
 
 # Run installer
 sudo bash deployment/install.sh
