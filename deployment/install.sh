@@ -67,12 +67,16 @@ echo "📥 Cloning VPS Builder repository..."
 if [ -d "$INSTALL_DIR/.git" ]; then
     echo "Repository already exists, pulling latest changes..."
     cd $INSTALL_DIR
+    # Note: Using sudo because $INSTALL_DIR is owned by root initially
+    # Ownership is corrected in the next step
     sudo git pull
 else
+    # Note: Using sudo to write to /opt/vpsbuilder (system directory)
+    # Ownership is corrected in the next step
     sudo git clone https://github.com/Cbetts1/Let-s-.git .
 fi
 
-# Set ownership
+# Set ownership (this corrects the ownership from sudo git operations above)
 echo ""
 echo "🔒 Setting file permissions..."
 sudo chown -R $SERVICE_USER:$SERVICE_USER $INSTALL_DIR

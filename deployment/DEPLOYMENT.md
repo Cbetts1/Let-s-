@@ -38,6 +38,8 @@ sudo useradd -r -s /bin/bash -d /opt/vpsbuilder vpsbuilder
 ```bash
 sudo mkdir -p /opt/vpsbuilder
 cd /opt/vpsbuilder
+# Clone as root since /opt/vpsbuilder is a system directory
+# Ownership will be corrected in the next step
 sudo git clone https://github.com/Cbetts1/Let-s-.git .
 sudo chown -R vpsbuilder:vpsbuilder /opt/vpsbuilder
 ```
