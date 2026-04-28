@@ -1,0 +1,36 @@
+[Unit]
+Description=VPS Builder - Web-based Project Builder and Deployer
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/vpsbuilder/backend
+Environment="PATH=/opt/vpsbuilder/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+Environment="PYTHONUNBUFFERED=1"
+
+# Load environment variables from file
+EnvironmentFile=/opt/vpsbuilder/.env
+
+# Start command
+ExecStart=/opt/vpsbuilder/venv/bin/python /opt/vpsbuilder/backend/main.py
+
+# Restart policy
+Restart=always
+RestartSec=5
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/vpsbuilder/data /var/www
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=vpsbuilder
+
+[Install]
+WantedBy=multi-user.target
